@@ -1,0 +1,15 @@
+class-blueprint, obj - instance of a class (i.e. jane)
+encapsulation - data and operations (methods) bundled as one thing
+data type - values variable takes on, the possible values it can take and operations that can be down on it
+    (eg 9, can take on vals 1,2,3,4, operations + - x /)
+abstraction - taking something and only show essential features (i.e. a student is also a person)
+     a class is also an abstraction and a data type
+stub - doesn't actually do anything other than declaring itself and the parameters it accepts (placeholder for implementation)
+strings cannot ==, must use.equals()
+linear search - running time grows linearly as input size
+
+eg：How long will it take to find a student in each case? (Assume each iteration of the for loop takes
+   0.004 milliseconds.)
+   best case - 0.004 ms
+   worst case - 4 ms (assuming 100 students max)
+
