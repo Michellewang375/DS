@@ -13,3 +13,15 @@ eg：How long will it take to find a student in each case? (Assume each iteratio
    best case - 0.004 ms
    worst case - 4 ms (assuming 100 students max)
 
+A Data Structure encapsulates organized mechanisms for efficiently storing, accessing & manipulating data.
+
+BINARY SEARCH RUNTIME
+step - search in space - math
+0            n            n/2^0
+1           n/2           n/2^1
+...
+x            1            n/2^x --> x = log(2)n
+
+How long will it take to find a student in each case? (Assume the students array is 
+sorted and each step through the search process takes 0.004 milliseconds.)
+1000 students --> best: 0.004ms     worst: log2(1000)*0.004 = 10(0.004) = 0.04ms
